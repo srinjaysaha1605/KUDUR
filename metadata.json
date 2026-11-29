@@ -1,0 +1,8 @@
+{
+  "name": "KUDUR",
+  "description": "KUDUR transforms your name into one timeless personal seal inspired by ancient Mesopotamian art.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

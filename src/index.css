@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  --bg-obsidian: #050505;
+  --ink-ivory: #ede6d6;
+  --accent-amber: #e5a93b;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-obsidian);
+    color: var(--ink-ivory);
+    font-family: "Cormorant Garamond", Georgia, serif;
+    overflow-x: hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  * {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  *::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+}
+
+.font-cuneiform {
+  font-family: "Noto Sans Cuneiform", "Segoe UI Historic", serif;
+  font-weight: 400;
+}
+
+.font-monument {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
